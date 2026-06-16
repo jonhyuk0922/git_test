@@ -1,0 +1,14 @@
+# OS가 자동으로 만드는 파일
+.DS_Store
+Thumbs.db
+
+# 임시·자동 생성 파일
+*.tmp
+~$*
+
+# 민감 정보 (절대 GitHub에 올리면 안 됨)
+.env
+api_key.txt
+
+# 도구 상태 폴더 (oh-my-claudecode 로컬 상태)
+.omc/
